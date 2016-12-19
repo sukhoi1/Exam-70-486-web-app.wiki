@@ -3,9 +3,9 @@
 * css: font family;
 * html: html helpers;
 * html: form post:
-     * input id="joindate" name="joindate" type="date" value=""
-     * @Html.TextBox("lastname", **Request["lastname"]**)
-     * @Html.TextBoxFor(m => m.FirstName, new { @placeholder = "First name"})
+     * input id="joindate" name="joindate" type="date" value="" <- mistype is possible;
+     * @Html.TextBox("lastname", **Request["lastname"]**) <- property name duplicate;
+     * @Html.TextBoxFor(m => m.FirstName, new { @placeholder = "First name"}) <- ok.
 
 ***
 
