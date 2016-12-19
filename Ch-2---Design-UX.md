@@ -15,7 +15,7 @@
 
 * client-side validation
 * prototypal inheritance
-* 
+* data annotations
 
 ***
 
