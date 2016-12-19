@@ -1,4 +1,4 @@
-2.1 - Css and forms
+2.1 - Css And Forms
 
 * css bundle: @Styles.Render("~/Content/css") => link href="/Content/site.css" rel="stylesheet";
 * css: font family;
@@ -12,6 +12,10 @@
 ***
 
 2.2 - Client Side Validation
+
+* client-side validation
+* prototypal inheritance
+* 
 
 ***
 
