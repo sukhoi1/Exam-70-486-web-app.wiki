@@ -12,3 +12,5 @@ Welcome to the Exam-70-486-web-app wiki!
      * action is action-centric, business logic: @Html.Action;
      * editor template is model-centric: @Html.EditorFor(model => model.Foo);
      * display template is model-centric: @Html.DisplayFor(model => model.Foo);
+     * @RenderBody();
+     * @RenderSection();
