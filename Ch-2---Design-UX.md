@@ -6,6 +6,7 @@
      * input id="joindate" name="joindate" type="date" value="" <- mistype is possible;
      * @Html.TextBox("lastname", **Request["lastname"]**) <- property name duplicate;
      * @Html.TextBoxFor(m => m.FirstName, new { @placeholder = "First name"}) <- ok.
+* partial views;
 
 ***
 
