@@ -1,5 +1,5 @@
 2.1 - 
-* css bundle: @Styles.Render("~/Content/css") => <link href="/Content/site.css" rel="stylesheet"/>;
+* css bundle: @Styles.Render("~/Content/css") => link href="/Content/site.css" rel="stylesheet";
 * css: font family;
 * html: html helpers;
 * html: form post:
