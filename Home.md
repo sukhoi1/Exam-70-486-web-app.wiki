@@ -6,7 +6,7 @@ Welcome to the Exam-70-486-web-app wiki!
      * partial views (CH 18);
 * 2.2:
      * model validation (CH 23);
-* 2.3:
+* 2.3 (CH18):
      * layout, inline functions;
      * partial view is view-centric, no business logic: @Html.Partial;
      * action is action-centric, business logic: @Html.Action;
