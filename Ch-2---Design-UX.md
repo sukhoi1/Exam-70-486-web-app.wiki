@@ -33,6 +33,7 @@
 
 * client-side event handler;
 * prototypal inheritance;
+* jquery - fade show;
 
 ***
 
