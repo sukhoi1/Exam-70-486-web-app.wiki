@@ -1,4 +1,5 @@
-2.1 - 
+2.1 - Css and forms
+
 * css bundle: @Styles.Render("~/Content/css") => link href="/Content/site.css" rel="stylesheet";
 * css: font family;
 * html: html helpers;
@@ -7,6 +8,10 @@
      * @Html.TextBox("lastname", **Request["lastname"]**) <- property name duplicate;
      * @Html.TextBoxFor(m => m.FirstName, new { @placeholder = "First name"}) <- ok.
 * partial views;
+
+***
+
+2.2 - Client Side Validation
 
 ***
 
