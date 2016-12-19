@@ -28,6 +28,9 @@
           * ClientValidationEnabled
           * UnobtrusiveJavaScriptEnabled
 
+* client-side event handler;
+* prototypal inheritance;
+
 ***
 
 * UI - (the user interface) the interface to interact with the application
