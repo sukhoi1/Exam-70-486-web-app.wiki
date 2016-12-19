@@ -29,6 +29,8 @@
           * UnobtrusiveJavaScriptEnabled
 * @using (Ajax.BeginForm("PerformAction", new AjaxOptions { OnSuccess = "OnSuccess", OnFailure = "OnFailure" })) { ... }
 
+***
+
 * client-side event handler;
 * prototypal inheritance;
 
