@@ -20,6 +20,7 @@
 * @Html.ValidationSummary(true)
 * @Html.ValidationMessageFor(model => model.Title)
 * ModelState property;
+* (?) Message to data-annotation attribute;
 
 ***
 
