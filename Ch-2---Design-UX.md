@@ -16,6 +16,7 @@
 * client-side validation
 * prototypal inheritance
 * data annotations
+* Note: data annotations, filters are attributes;
 
 ***
 
