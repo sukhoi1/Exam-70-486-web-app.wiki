@@ -17,6 +17,8 @@
 * prototypal inheritance
 * data annotations
 * Note: data annotations, filters are attributes;
+* @Html.ValidationSummary(true)
+* @Html.ValidationMessageFor(model => model.Title)
 
 ***
 
