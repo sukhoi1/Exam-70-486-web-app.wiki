@@ -21,6 +21,8 @@
 * @Html.ValidationMessageFor(model => model.Title)
 * ModelState property;
 * (?) Message to data-annotation attribute;
+* Remote validation has two parts: 
+* Typically, you create a validation-specific controller to handle all your validation.
 
 ***
 
