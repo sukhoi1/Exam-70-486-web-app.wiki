@@ -7,8 +7,8 @@ Welcome to the Exam-70-486-web-app wiki!
 * 2.2:
      * model validation (CH 23);
 * 2.3:
-     * partial view is view-centric;
      * layout;
+     * partial view is view-centric: @Html.Partial;
+     * action is action-centric: @Html.Action;
      * editor template is model-centric: @Html.EditorFor(model => model.Foo);
      * display template is model-centric: @Html.DisplayFor(model => model.Foo);
-     * http://stackoverflow.com/questions/5037580/asp-net-mvc-3-partial-vs-display-template-vs-editor-template
