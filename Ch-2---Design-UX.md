@@ -4,7 +4,7 @@
 * html: html helpers;
 * html: form post:
      * input id="joindate" name="joindate" type="date" value=""
-     * @Html.TextBox("lastname", Request["lastname"])
+     * @Html.TextBox("lastname", **Request["lastname"]**)
      * @Html.TextBoxFor(m => m.FirstName, new { @placeholder = "First name"})
 
 ***
