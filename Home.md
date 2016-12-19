@@ -13,4 +13,4 @@ Welcome to the Exam-70-486-web-app wiki!
      * editor template is model-centric: @Html.EditorFor(model => model.Foo);
      * display template is model-centric: @Html.DisplayFor(model => model.Foo);
      * @RenderBody();
-     * @RenderSection();
+     * @RenderSection("scripts", required: false);
