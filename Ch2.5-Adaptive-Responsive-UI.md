@@ -4,5 +4,7 @@
 Image example. Responsive is 1st and adaptive is 2nd: 
 https://cdn.css-tricks.com/wp-content/uploads/2015/11/rwd-vs-adapt-example.gif
 
+***
+
 Subtle difference:
 * **Devise readable** (@media query) website vs. **devise-specific** UI;
