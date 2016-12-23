@@ -4,7 +4,7 @@
      * IHttpModule;
      * HttpApplication has 22 available events that can be subscribed to in the Init method (of IHttpModule);
      * httpModule: configuration section in the Web.config;
-* http handler (sync/async);
+* http handler (sync/async) inject preprocessing logic based on the extension of the file name requested;
 * request life-cycle (pipeline, application flow); 
 * HttpRequest and HttpResponse;
 * Default modules and handlers;
