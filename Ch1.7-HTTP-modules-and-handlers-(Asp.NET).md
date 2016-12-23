@@ -1,6 +1,8 @@
 ### Ch1.7 HTTP modules and handlers
 
-* http module (sync/async)
+* http module (sync/async):
+     * IHttpModule;
+     * HttpApplication has 22 available events that can be subscribed to in the Init method;
 * http handler (sync/async)
 * request life-cycle
 * request pipeline
