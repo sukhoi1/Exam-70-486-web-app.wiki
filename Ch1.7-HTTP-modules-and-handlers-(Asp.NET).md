@@ -17,7 +17,8 @@ Modules and handlers intercept, participate, or modify each request.
 
 **Task:** What should be used **module** or **handler** when you want to add a watermark for all images on website?
 
-The general application flow is 
+The general application flow is:
+
 1. validation, 
 2. URL mapping, 
 3. a set of events, 
