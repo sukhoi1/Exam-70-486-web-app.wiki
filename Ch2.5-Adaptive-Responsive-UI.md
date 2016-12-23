@@ -1,2 +1,2 @@
-* Adaptive - adaptive websites adapt to the width of the browser at **specific points**;
-* Responsive (continuous, R#, advanced) - websites respond to the size of the browser at **any given point**;
+* Adaptive - containers have **predefined points** depending on browser width;
+* Responsive (continuous, R#, advanced) - containers are **continuous** depending on browser width;
