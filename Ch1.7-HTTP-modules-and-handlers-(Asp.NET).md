@@ -3,3 +3,4 @@
 * http module
 * http handler
 * request life-cycle
+* request pipeline
