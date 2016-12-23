@@ -6,7 +6,6 @@
      * httpModule: configuration section in the Web.config;
 * http handler (sync/async);
 * request life-cycle (pipeline, application flow); 
-
 * HttpRequest
 * HttpResponse
 
