@@ -9,6 +9,10 @@
 * HttpRequest and HttpResponse;
 * Default modules and handlers;
 
+**Difference**: when planning to develop an IIS feature, the first question you should ask is whether this feature is responsible for serving requests to a specific URL/extension or applies to all requests based on a set of arbitrary rules. 
+* If thekey consideration is the URL, you should use an **HTTP handler**. 
+* If you want to work on every request regardless of URL, and you are prepared to work with an event-driven framework, you should create an **HTTP module**.
+
 ***
 
 ### What is the difference between a **module** and a **handler**?
