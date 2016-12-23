@@ -7,6 +7,9 @@
 * http handler (sync/async);
 * request life-cycle (pipeline, application flow); 
 
+* HttpRequest
+* HttpResponse
+
 ***
 
 ### What is the difference between a **module** and a **handler**?
