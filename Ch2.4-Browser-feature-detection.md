@@ -1,6 +1,6 @@
 ### Ch2.4 Browser feature detection
 
-* meta name="viewport" (or viewport <meta>) - is another choice for designing a mobile-viewable website;
+* meta name="viewport" (or viewport meta) - is another choice for designing a mobile-viewable website;
 * **DisplayModeProvider evaluates incoming requests** and routes them based on the values in the **user agent**;
 * @media query;
 * browser detection.
