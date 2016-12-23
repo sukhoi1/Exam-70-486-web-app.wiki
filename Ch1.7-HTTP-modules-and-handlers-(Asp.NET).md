@@ -3,6 +3,7 @@
 * http module (sync/async):
      * IHttpModule;
      * HttpApplication has 22 available events that can be subscribed to in the Init method;
+     * httpModule: configuration section in the Web.config;
 * http handler (sync/async)
 * request life-cycle
 * request pipeline
