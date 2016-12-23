@@ -1,7 +1,7 @@
 ### Ch2.4 Browser feature detection
 
 * meta name="viewport";
-* DisplayModeProvider;
+* DisplayModeProvider evaluates **incoming requests** and **routes them** based on the values in the **user agent**;
 * @media query;
 * browser detection.
 
