@@ -3,7 +3,8 @@
 * meta name="viewport" (or viewport meta) - is another choice for designing a mobile-viewable website;
 * **DisplayModeProvider evaluates incoming requests** and routes them based on the values in the **user agent**;
 * @media query;
-* browser detection.
+* browser feature detection (modernizr);
+* mobile detection (jQuery Mobile).
 
 -moz-, -o-, -ie-
 
