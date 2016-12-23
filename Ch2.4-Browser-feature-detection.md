@@ -4,3 +4,5 @@
 * DisplayModeProvider;
 * @media query;
 * browser detection.
+
+-moz-, -o-, -ie-
