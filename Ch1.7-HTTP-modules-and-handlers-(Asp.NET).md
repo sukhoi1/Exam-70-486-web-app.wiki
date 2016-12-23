@@ -1,6 +1,6 @@
 ### Ch1.7 HTTP modules and handlers
 
-* http module (sync/async):
+* http module (sync/async) are event-based and inject preprocessing logic before a resource is requested:
      * IHttpModule;
      * HttpApplication has 22 available events that can be subscribed to in the Init method (of IHttpModule);
      * httpModule: configuration section in the Web.config;
