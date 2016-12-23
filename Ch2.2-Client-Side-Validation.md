@@ -1,4 +1,4 @@
-### 2.2 Client Side Validation
+### Ch2.2 Client Side Validation
 
 * client-side validation
 * prototypal inheritance
