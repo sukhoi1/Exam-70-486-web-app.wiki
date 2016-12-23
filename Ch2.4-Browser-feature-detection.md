@@ -8,3 +8,5 @@
 -moz-, -o-, -ie-
 
 mobile devices
+
+CRUD is turned off on mobile version of some websites. Read only access is available.
