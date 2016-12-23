@@ -16,4 +16,4 @@ Modules are called before and after the handler executes.
 Modules and handlers intercept, participate, or modify each request.
 
 
-What should be used **module** or **handler** when you want to add a watermark for all images on website?
+Task: What should be used **module** or **handler** when you want to add a watermark for all images on website?
