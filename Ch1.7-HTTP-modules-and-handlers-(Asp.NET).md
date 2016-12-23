@@ -10,3 +10,4 @@
 ### What is the difference between a **module** and a **handler**?
 
 Modules are called before and after the handler executes.
+Modules and handlers intercept, participate, or modify each request.
