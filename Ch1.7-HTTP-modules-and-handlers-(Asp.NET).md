@@ -4,9 +4,8 @@
      * IHttpModule;
      * HttpApplication has 22 available events that can be subscribed to in the Init method (of IHttpModule);
      * httpModule: configuration section in the Web.config;
-* http handler (sync/async)
-* request life-cycle
-* request pipeline
+* http handler (sync/async);
+* request life-cycle (pipeline, application flow); 
 
 ***
 
@@ -17,3 +16,10 @@ Modules and handlers intercept, participate, or modify each request.
 
 
 **Task:** What should be used **module** or **handler** when you want to add a watermark for all images on website?
+
+The general application flow is 
+1. validation, 
+2. URL mapping, 
+3. a set of events, 
+4. the handler, and 
+5. a set of events.
