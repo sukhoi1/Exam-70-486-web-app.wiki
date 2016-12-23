@@ -6,3 +6,5 @@
 * browser detection.
 
 -moz-, -o-, -ie-
+
+mobile devices
