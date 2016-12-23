@@ -1,6 +1,6 @@
 ### Ch2.4 Browser feature detection
 
-* <meta name="viewport" />;
+* meta name="viewport";
 * DisplayModeProvider;
 * @media query;
 * browser detection.
