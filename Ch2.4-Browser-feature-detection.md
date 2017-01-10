@@ -12,7 +12,7 @@
 3. **fallback** - is alternative content to be substituted (external resource cannot be used because of browser limitiations);
 
 ### Cross browser and **mobile device**
-* Visisble area of device: < meta name="viewport" content="width=device-width" >;
+* Visible area of device: < meta name="viewport" content="width=device-width" >;
 * @media (min-width:px) and (**orientation**:portrait) query (do not confuse with REST hypermedia, that sounds similar); 
 * **System.Web.Mvc.VirtualPathProviderViewEngine.DisplayModeProvider** default values: mobile and default.
      * To add a mobile version of an Index.cshtml page **Index.Mobile.cshtml**;
