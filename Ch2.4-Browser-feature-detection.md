@@ -1,6 +1,6 @@
 ### Ch2.4 Browser feature detection
 
-### Bad Questions
+### Bad Questions (not explained the key differences and tools to detect: device, browser, feature)
 
 * mobile devices;
 * browser detection;
