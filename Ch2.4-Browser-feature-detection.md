@@ -13,7 +13,7 @@
 
 ### Cross browser and **mobile device**
 * < meta name="viewport" >;
-* @media query (do not confuse with REST hypermedia); 
+* @media query (do not confuse with REST hypermedia, that sounds similar); 
 * **DisplayModeProvider evaluates incoming requests** and routes them based on the values in the **user agent**;
 
 * mobile detection (jQuery Mobile).
