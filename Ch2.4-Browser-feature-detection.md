@@ -16,6 +16,7 @@
 * @media query (do not confuse with REST hypermedia, that sounds similar); 
 * **System.Web.Mvc.VirtualPathProviderViewEngine.DisplayModeProvider** default values: mobile and default.
      * To add a mobile version of an Index.cshtml page **Index.Mobile.cshtml**;
+     * Logic should be added to Global.asax file;
      * Evaluates incoming requests and routes them _based on the values in the user agent_;
 * jQuery Mobile, Sencha Touch, and Kendo UI: to create more cohesive UIs;
 * vendor extensions: -moz-, -o-, -ie-;
