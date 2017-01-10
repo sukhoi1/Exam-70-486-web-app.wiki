@@ -3,8 +3,8 @@
 * mobile devices;
 * 
 
-* browser feature detection (**modernizr** is a JavaScript library that detects HTML5 and CSS3 features in the user's browser);
-* userAgent header. Pure javascript (`navigator` is part of `window` object): navigator.userAgent.indexOf("MSIE");
+1. browser feature detection (**modernizr** is a JavaScript library that detects HTML5 and CSS3 features in the user's browser);
+2. userAgent header. Pure javascript (`navigator` is part of `window` object): navigator.userAgent.indexOf("MSIE");
 * < meta name="viewport" >;
 * 
 * **DisplayModeProvider evaluates incoming requests** and routes them based on the values in the **user agent**;
