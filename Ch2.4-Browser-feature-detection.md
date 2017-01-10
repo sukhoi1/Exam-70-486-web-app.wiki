@@ -27,3 +27,6 @@
 * browser-specific feature check: `if(window.addEventListener) { window.addEventListener(...); }`;
 
 CRUD is turned off on mobile version of some websites. Read only access is available.
+
+### Not listed
+* System.Web.HttpBrowserCapabilities
