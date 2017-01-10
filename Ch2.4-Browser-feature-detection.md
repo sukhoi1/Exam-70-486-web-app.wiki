@@ -15,7 +15,7 @@
 * < meta name="viewport" >;
 * @media query (do not confuse with REST hypermedia, that sounds similar); 
 * **System.Web.Mvc.VirtualPathProviderViewEngine.DisplayModeProvider** default values: mobile and default.
-     * To add a mobile version of an Index.cshtml page Index.Mobile.cshtml;
+     * To add a mobile version of an Index.cshtml page **Index.Mobile.cshtml**;
 
  Evaluates incoming requests and routes them based on the values in the **user agent**;
 
