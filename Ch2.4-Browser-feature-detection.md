@@ -14,7 +14,10 @@
 ### Cross browser and **mobile device**
 * < meta name="viewport" >;
 * @media query (do not confuse with REST hypermedia, that sounds similar); 
-* **DisplayModeProvider evaluates incoming requests** and routes them based on the values in the **user agent**;
+* **System.Web.Mvc.VirtualPathProviderViewEngine.DisplayModeProvider** default values: mobile and default.
+     * To add a mobile version of an Index.cshtml page Index.Mobile.cshtml;
+
+ Evaluates incoming requests and routes them based on the values in the **user agent**;
 
 * mobile detection (jQuery Mobile).
 * vendor extensions: -moz-, -o-, -ie-
