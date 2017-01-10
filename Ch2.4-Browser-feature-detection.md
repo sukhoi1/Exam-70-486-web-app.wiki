@@ -1,5 +1,7 @@
 ### Ch2.4 Browser feature detection
 
+### Bad Questions
+
 * mobile devices;
 * browser detection;
 * feature detection;
