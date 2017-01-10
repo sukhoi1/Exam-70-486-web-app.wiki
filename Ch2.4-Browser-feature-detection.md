@@ -16,10 +16,9 @@
 * @media query (do not confuse with REST hypermedia, that sounds similar); 
 * **System.Web.Mvc.VirtualPathProviderViewEngine.DisplayModeProvider** default values: mobile and default.
      * To add a mobile version of an Index.cshtml page **Index.Mobile.cshtml**;
+     * Evaluates incoming requests and routes them _based on the values in the user agent_;
+* jQuery Mobile, Sencha Touch, and Kendo UI: to create more cohesive UIs;
+* vendor extensions: -moz-, -o-, -ie-;
 
- Evaluates incoming requests and routes them based on the values in the **user agent**;
-
-* mobile detection (jQuery Mobile).
-* vendor extensions: -moz-, -o-, -ie-
 
 CRUD is turned off on mobile version of some websites. Read only access is available.
