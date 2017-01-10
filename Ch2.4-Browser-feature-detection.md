@@ -6,7 +6,7 @@
 * browser detection;
 * feature detection;
 
-**Tools**: chrome rendering engine, hhtp://browserstack.com;
+**Tools**: chrome rendering engine, [browserstack.com](http://browserstack.com);
 
 ***
 ### Browser features
