@@ -20,6 +20,6 @@
      * Evaluates incoming requests and routes them _based on the values in the user agent_;
 * jQuery Mobile, Sencha Touch, and Kendo UI: to create more cohesive UIs;
 * vendor extensions: -moz-, -o-, -ie-;
-
+* browser-specific feature check: if(window.addEventListener) { window.addEventListener(...); };
 
 CRUD is turned off on mobile version of some websites. Read only access is available.
