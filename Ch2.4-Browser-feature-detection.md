@@ -13,7 +13,7 @@
 
 ### Cross browser and **mobile device**
 * < meta name="viewport" content="width=device-width" >;
-* @media query (do not confuse with REST hypermedia, that sounds similar); 
+* @media (min-width:px) and (**orientation**:portrait) query (do not confuse with REST hypermedia, that sounds similar); 
 * **System.Web.Mvc.VirtualPathProviderViewEngine.DisplayModeProvider** default values: mobile and default.
      * To add a mobile version of an Index.cshtml page **Index.Mobile.cshtml**;
      * Logic should be added to Global.asax file;
