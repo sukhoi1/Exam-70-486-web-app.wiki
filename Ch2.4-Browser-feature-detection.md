@@ -5,13 +5,17 @@
 * feature detection;
 
 ***
+### Browser features
 
 1. browser feature detection (**modernizr** is a JavaScript library that detects HTML5 and CSS3 features in the user's browser);
 2. userAgent header. Pure javascript (`navigator` is part of `window` object): navigator.userAgent.indexOf("MSIE");
+3. **fallback** - is alternative content to be substituted (external resource cannot be used because of browser limitiations);
+
+### Cross browser and **mobile device**
 * < meta name="viewport" >;
-* 
+* @media query (do not confuse with REST hypermedia); 
 * **DisplayModeProvider evaluates incoming requests** and routes them based on the values in the **user agent**;
-* @media query;
+
 * mobile detection (jQuery Mobile).
 * vendor extensions: -moz-, -o-, -ie-
 
