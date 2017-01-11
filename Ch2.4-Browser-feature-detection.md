@@ -26,7 +26,7 @@ Exam tip: _questions do not explain the key differences and tools to detect: dev
 * **Responsive design**: @media (min-width:px) and (**orientation**:portrait) query (do not confuse with REST hypermedia, that sounds similar); `class="hidden-xs"`; 
 * **System.Web.Mvc.VirtualPathProviderViewEngine.DisplayModeProvider** default values: mobile and default.
      * To add a mobile version of an Index.cshtml page **Index.Mobile.cshtml**;
-     * Registering **context condition** logic of DisplayModeProvider in Global.asax file;
+     * Registering **context condition** logic of DisplayModeProvider in Global.asax file: `context.GetOverridenUserAgent().IndexOf("ie", IgnoreCase) >= 0`;
      * Evaluates incoming requests and routes them _based on the values in the user agent_;
 * jQuery Mobile, Sencha Touch, and Kendo UI: to create more cohesive UIs;
 
