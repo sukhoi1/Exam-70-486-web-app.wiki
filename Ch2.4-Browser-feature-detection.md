@@ -6,8 +6,6 @@
 * browser detection;
 * feature detection;
 
-**Tools**: chrome rendering engine, [browserstack.com](http://browserstack.com), real devices;
-
 ***
 ### Browser features
 
@@ -44,7 +42,7 @@ CRUD is turned off on mobile version of some websites. Read only access is avail
 
 ### Emulation mobile devices
 * Google chrome view engine - at the beginning;
-* browserstack.com;
+* [browserstack.com](http://browserstack.com);
 * testing on real devices - for complete result;
 
 ### Meta ViewPort
