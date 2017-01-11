@@ -1,4 +1,4 @@
-### Ch2.4 Browser feature detection
+### Ch2.4 Browser feature detection (the best chapter name is "USER AGENT")
 
 Exam tip: _questions do not explain the key differences and tools to detect: device, browser, feature)_;
 
