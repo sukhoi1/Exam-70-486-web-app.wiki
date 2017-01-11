@@ -12,6 +12,8 @@ Exam tip: _questions do not explain the key differences and tools to detect: dev
 1. browser **feature detection** (**modernizr** is a JavaScript library that detects HTML5 and CSS3 features in the user's browser);
 2. userAgent header, **pure javascript** (`navigator` is part of `window` object): navigator.userAgent.indexOf("MSIE");
 3. **fallback** - is alternative content to be substituted (external resource cannot be used because of browser limitiations);
+* vendor extensions: -moz-, -o-, -ie-;
+* browser-specific feature check: `if(window.addEventListener) { window.addEventListener(...); }`;
 
 ### Device detection and responsive design (the difference is subtle)
 * Visible area of device: < meta name="viewport" content="width=device-width" >;
@@ -21,6 +23,7 @@ Exam tip: _questions do not explain the key differences and tools to detect: dev
      * To add a mobile version of an Index.cshtml page **Index.Mobile.cshtml**;
      * Registering logic should be added to Global.asax file;
      * Evaluates incoming requests and routes them _based on the values in the user agent_;
+* jQuery Mobile, Sencha Touch, and Kendo UI: to create more cohesive UIs;
 
 CRUD is turned off on mobile version of some websites. Read only access is available.
 
@@ -46,8 +49,3 @@ CRUD is turned off on mobile version of some websites. Read only access is avail
 | Without the viewport meta tag | With the viewport meta tag |
 | ------------- | ------------- |
 | <img src="http://www.w3schools.com/css/img_viewport1.png" />  | <img src="http://www.w3schools.com/css/img_viewport2.png" /> |
-
-Etc. browser features:
-* jQuery Mobile, Sencha Touch, and Kendo UI: to create more cohesive UIs;
-* vendor extensions: -moz-, -o-, -ie-;
-* browser-specific feature check: `if(window.addEventListener) { window.addEventListener(...); }`;
