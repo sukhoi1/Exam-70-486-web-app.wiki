@@ -18,7 +18,8 @@
 ### Cross browser and **mobile device**
 * Visible area of device: < meta name="viewport" content="width=device-width" >;
      * Example: http://www.w3schools.com/css/css_rwd_viewport.asp
-* **Responsive design**: @media (min-width:px) and (**orientation**:portrait) query (do not confuse with REST hypermedia, that sounds similar); 
+* **Responsive design**: @media (min-width:px) and (**orientation**:portrait) query (do not confuse with REST hypermedia, that sounds similar);
+* `class="hidden-xs"`; 
 * **System.Web.Mvc.VirtualPathProviderViewEngine.DisplayModeProvider** default values: mobile and default.
      * To add a mobile version of an Index.cshtml page **Index.Mobile.cshtml**;
      * Registering logic should be added to Global.asax file;
@@ -41,11 +42,6 @@ CRUD is turned off on mobile version of some websites. Read only access is avail
 1. Path to **browser** files: %SystemRoot%\Microsoft.NET\Framework\v4.0.30319\Config\Browsers;
 2. **Alternative** to browser files: KindleCapabilities : HttpCapabilitiesProvider;
 3. **Third-party** capabilities provider;
-
-***
-
-* Responsive (R#, advanced) - continuous, `class="hidden-xs"`;
-* Adaptive - discrete;
 
 ### Emulation mobile devices
 * Google chrome view engine - at the beginning;
