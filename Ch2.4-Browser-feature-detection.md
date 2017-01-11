@@ -1,4 +1,4 @@
-### Ch2.4 Browser feature detection (the best chapter name is "USER AGENT")
+### Ch2.4 Browser feature detection (I'd name this chapter as "USER AGENT")
 
 > **The key** is **user-agent** which is part of each **http-request**:
 > - Server: DisplayModeProvider (I'd name this class as: UserAgentViewProvider) -> switch device-specific views;
