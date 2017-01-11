@@ -30,10 +30,11 @@
 CRUD is turned off on mobile version of some websites. Read only access is available.
 
 ### Not listed
-* System.Web.HttpBrowserCapabilities (which is populated by user-agent string using a set of browser files):
+* System.Web.HttpBrowserCapabilities (which is populated by **user-agent** string using a set of **browser files**):
      * View: @Request.Browser.Browser;
      * View: @Request.Browser.IsMobileDevice;
      * View: @Request.Browser.IsMobileDevice;
+     * Path to browser files: %SystemRoot%\Microsoft.NET\Framework\v4.0.30319\Config\Browsers;
 
 ### ViewPort
 | Without the viewport meta tag | With the viewport meta tag |
