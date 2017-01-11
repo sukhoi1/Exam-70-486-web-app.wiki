@@ -12,8 +12,8 @@ Exam tip: _questions do not explain the key differences and tools to detect: dev
 1. browser **feature detection** (**modernizr** is a JavaScript library that detects HTML5 and CSS3 features in the user's browser);
 2. userAgent header, **pure javascript** (`navigator` is part of `window` object): navigator.userAgent.indexOf("MSIE");
 3. **fallback** - is alternative content to be substituted (external resource cannot be used because of browser limitiations);
-* vendor extensions: -moz-, -o-, -ie-;
-* browser-specific feature check: `if(window.addEventListener) { window.addEventListener(...); }`;
+     * vendor extensions: -moz-, -o-, -ie-;
+     * browser-specific feature check: `if(window.addEventListener) { window.addEventListener(...); }`;
 
 ### Device detection and responsive design (the difference is subtle)
 * Visible area of device: < meta name="viewport" content="width=device-width" >;
