@@ -1,6 +1,6 @@
 ### Ch2.4 Browser feature detection
 
-### Bad Questions (not explained the key differences and tools to detect: device, browser, feature)
+Exam tip: _questions do not explain the key differences and tools to detect: device, browser, feature)_;
 
 * mobile devices;
 * browser detection;
