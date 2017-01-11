@@ -36,7 +36,7 @@ CRUD is turned off on mobile version of some websites. Read only access is avail
      * View: @Request.Browser.MobileDeviceModel;
      * View: @Request.Browser.[etc];
 
-* **HttpBrowserCapabilities** is populated by **user-agent**; Handling user-agent options:
+* **HttpBrowserCapabilities** is populated from **user-agent** request value; Handling user-agent options:
 
 1. Path to browser files: %SystemRoot%\Microsoft.NET\Framework\v4.0.30319\Config\Browsers;
 2. Alternative to **browser files**: KindleCapabilities : HttpCapabilitiesProvider;
