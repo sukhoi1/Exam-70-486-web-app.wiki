@@ -36,6 +36,9 @@ CRUD is turned off on mobile version of some websites. Read only access is avail
      * View: @Request.Browser.IsMobileDevice;
      * Path to browser files: %SystemRoot%\Microsoft.NET\Framework\v4.0.30319\Config\Browsers;
 
+* Responsive (R#, advanced) - continuous;
+* Adaptive - discrete;
+
 ### ViewPort
 | Without the viewport meta tag | With the viewport meta tag |
 | ------------- | ------------- |
