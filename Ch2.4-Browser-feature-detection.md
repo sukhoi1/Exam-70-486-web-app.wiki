@@ -7,7 +7,7 @@ Exam tip: _questions do not explain the key differences and tools to detect: dev
 * feature detection;
 
 ***
-### Browser feature detection
+### Browser and feature detection
 
 1. browser **feature detection** (**modernizr** is a JavaScript library that detects HTML5 and CSS3 features in the user's browser);
 2. userAgent header, **pure javascript** (`navigator` is part of `window` object): navigator.userAgent.indexOf("MSIE");
