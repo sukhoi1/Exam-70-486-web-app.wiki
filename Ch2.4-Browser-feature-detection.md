@@ -1,8 +1,8 @@
 ### Ch2.4 Browser feature detection (the best chapter name is "USER AGENT")
 
 > **The key** is **user-agent** which is part of each **http-request**:
-> - Server: DisplayModeProvider (confusing class name) -> switch device-specific views;
-> - Server: HttpBrowserCapabilities (confusing class name) -> view `@Request.Browser.[etc]` properties;
+> - Server: DisplayModeProvider (irrelevant class name, better: UserAgentViewProvider) -> switch device-specific views;
+> - Server: HttpBrowserCapabilities (irrelevant class name, better: UserAgentViewProperties) -> view `@Request.Browser.[etc]` properties;
 > - Client: browser detection `navigator.userAgent.indexOf("MSIE")`;
 
 Exam tip: _questions do not explain the key differences and tools to detect: device, browser, feature)_;
