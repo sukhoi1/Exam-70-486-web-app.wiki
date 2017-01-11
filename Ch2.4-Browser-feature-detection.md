@@ -33,7 +33,6 @@ CRUD is turned off on mobile version of some websites. Read only access is avail
 * System.Web.HttpBrowserCapabilities
 
 ### ViewPort
-* Without the viewport meta tag 
-<img src="http://www.w3schools.com/css/img_viewport1.png" />
-* With the viewport meta tag 
-<img src="http://www.w3schools.com/css/img_viewport2.png" />
+| Without the viewport meta tag | With the viewport meta tag |
+| ------------- | ------------- |
+| <img src="http://www.w3schools.com/css/img_viewport1.png" />  | <img src="http://www.w3schools.com/css/img_viewport2.png" /> |
