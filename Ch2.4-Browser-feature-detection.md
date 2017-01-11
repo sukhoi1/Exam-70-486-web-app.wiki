@@ -15,8 +15,9 @@ Exam tip: _questions do not explain the key differences and tools to detect: dev
 ### Browser and feature detection
 
 1. browser **feature detection** (**modernizr** is a JavaScript library that detects HTML5 and CSS3 features in the user's browser);
-2. userAgent header, **pure javascript** (`navigator` is part of `window` object): navigator.userAgent.indexOf("MSIE");
-3. **fallback** - is alternative content to be substituted (external resource cannot be used because of browser limitiations);
+2. [http://caniuse.com/](http://caniuse.com/)
+3. userAgent header, **pure javascript** (`navigator` is part of `window` object): navigator.userAgent.indexOf("MSIE");
+4. **fallback** - is alternative content to be substituted (external resource cannot be used because of browser limitiations);
      * vendor extensions: -moz-, -o-, -ie-;
      * browser-specific feature check: `if(window.addEventListener) { window.addEventListener(...); }`;
 
