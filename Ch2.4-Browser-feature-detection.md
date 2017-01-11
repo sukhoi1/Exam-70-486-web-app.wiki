@@ -17,6 +17,7 @@
 
 ### Cross browser and **mobile device**
 * Visible area of device: < meta name="viewport" content="width=device-width" >;
+     * Example: http://www.w3schools.com/css/css_rwd_viewport.asp
 * @media (min-width:px) and (**orientation**:portrait) query (do not confuse with REST hypermedia, that sounds similar); 
 * **System.Web.Mvc.VirtualPathProviderViewEngine.DisplayModeProvider** default values: mobile and default.
      * To add a mobile version of an Index.cshtml page **Index.Mobile.cshtml**;
@@ -30,3 +31,9 @@ CRUD is turned off on mobile version of some websites. Read only access is avail
 
 ### Not listed
 * System.Web.HttpBrowserCapabilities
+
+### ViewPort
+* Without the viewport meta tag 
+<img src="http://www.w3schools.com/css/img_viewport1.png" />
+* With the viewport meta tag 
+<img src="http://www.w3schools.com/css/img_viewport2.png" />
