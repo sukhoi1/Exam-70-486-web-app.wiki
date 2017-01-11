@@ -52,7 +52,7 @@ CRUD is turned off on mobile version of some websites. Read only access is avail
 * browserstack.com;
 * testing on real devices - for complete result;
 
-### ViewPort
+### Meta ViewPort
 | Without the viewport meta tag | With the viewport meta tag |
 | ------------- | ------------- |
 | <img src="http://www.w3schools.com/css/img_viewport1.png" />  | <img src="http://www.w3schools.com/css/img_viewport2.png" /> |
