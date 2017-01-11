@@ -54,3 +54,9 @@ CRUD is turned off on mobile version of some websites. Read only access is avail
 | Without the viewport meta tag | With the viewport meta tag |
 | ------------- | ------------- |
 | <img src="http://www.w3schools.com/css/img_viewport1.png" />  | <img src="http://www.w3schools.com/css/img_viewport2.png" /> |
+
+>             DisplayModeProvider.Instance.Modes.Insert(0, new DefaultDisplayMode("demo")
+>             {
+>                 ContextCondition = (context => context.GetOverriddenUserAgent().IndexOf
+>                     ("iemobile", StringComparison.OrdinalIgnoreCase) >= 0)
+>             });
