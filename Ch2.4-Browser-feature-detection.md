@@ -7,7 +7,7 @@ Exam tip: _questions do not explain the key differences and tools to detect: dev
 * feature detection;
 
 ***
-### Browser features
+### Browser feature detection
 
 1. browser **feature detection** (**modernizr** is a JavaScript library that detects HTML5 and CSS3 features in the user's browser);
 2. userAgent header, **pure javascript** (`navigator` is part of `window` object): navigator.userAgent.indexOf("MSIE");
@@ -21,6 +21,8 @@ Exam tip: _questions do not explain the key differences and tools to detect: dev
      * To add a mobile version of an Index.cshtml page **Index.Mobile.cshtml**;
      * Registering logic should be added to Global.asax file;
      * Evaluates incoming requests and routes them _based on the values in the user agent_;
+
+Etc. browser features:
 * jQuery Mobile, Sencha Touch, and Kendo UI: to create more cohesive UIs;
 * vendor extensions: -moz-, -o-, -ie-;
 * browser-specific feature check: `if(window.addEventListener) { window.addEventListener(...); }`;
