@@ -18,8 +18,7 @@
 ### Cross browser and **mobile device**
 * Visible area of device: < meta name="viewport" content="width=device-width" >;
      * Example: http://www.w3schools.com/css/css_rwd_viewport.asp
-* **Responsive design**: @media (min-width:px) and (**orientation**:portrait) query (do not confuse with REST hypermedia, that sounds similar);
-* `class="hidden-xs"`; 
+* **Responsive design**: @media (min-width:px) and (**orientation**:portrait) query (do not confuse with REST hypermedia, that sounds similar); `class="hidden-xs"`; 
 * **System.Web.Mvc.VirtualPathProviderViewEngine.DisplayModeProvider** default values: mobile and default.
      * To add a mobile version of an Index.cshtml page **Index.Mobile.cshtml**;
      * Registering logic should be added to Global.asax file;
