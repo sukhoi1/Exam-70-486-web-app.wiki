@@ -8,3 +8,5 @@
 
 
 ### Ch 1.2: Design a distributed application
+* **Session**: InProc, OutProc, StateServer, SQLServer;
+* WCF: ServerProxy [http://www.topwcftutorials.net/2014/06/3-ways-generate-proxy-wcf-service.html](3 ways to generate proxy wcf service);
