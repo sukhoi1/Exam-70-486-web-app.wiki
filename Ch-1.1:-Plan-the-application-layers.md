@@ -12,6 +12,7 @@
 * ServiceProxy [3 ways to generate proxy](http://www.topwcftutorials.net/2014/06/3-ways-generate-proxy-wcf-service.html), [SO MVC-WCF](http://stackoverflow.com/a/15717335);
 
 Table from [CodeProject](https://www.codeproject.com/articles/406096/a-beginners-tutorial-for-understanding-windows):
+
 | Web Service  | WCF Service |
 | ------------- | ------------- |
 | Communication can happen over HTTP only  | Communication can happen over HTTP, TCP, IPC, or even MSMQ |
