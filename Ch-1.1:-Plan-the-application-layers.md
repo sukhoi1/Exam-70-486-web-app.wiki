@@ -4,3 +4,6 @@
 * https://github.com/sukhoi1/Architecture/wiki/1.1.-Layer:-Data-Access
 * https://github.com/sukhoi1/Architecture/wiki/1.2.-Layer:-Representation-(MVC)
 * http://dataguidance.codeplex.com/
+
+
+### Ch 1.2: Design a distributed application
