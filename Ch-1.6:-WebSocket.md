@@ -12,3 +12,8 @@
 * Connection loss: **onclose** or **onerror** client event;
 
 * [Hacking with WebSockets - Video - Black Hat](https://media.blackhat.com/bh-us-12/Briefings/Shekyan/BH_US_12_Shekyan_Toukharian_Hacking_Websocket_Slides.pdf)
+
+| Has | Http GET | Http POST | WebSocket |
+| -------------| ------------- |:-------------:| -----:|
+| HEADER | Yes | Yes | No |
+| BODY | No (URL) | Yes | Yes |
