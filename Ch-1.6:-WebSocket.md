@@ -10,3 +10,5 @@
 * donut or donut hole caching;
 * **If the browser does not handle HTML5**, the browser **will have to do the work to replace the WebSocket functionality**. In that case, you could include regularly timed AJAX calls, such as every 60 seconds, to substitute for the WebSocket functionality.
 * Connection loss: **onclose** or **onerror** client event;
+
+* [Hacking with WebSockets - Video - Black Hat](https://media.blackhat.com/bh-us-12/Briefings/Shekyan/BH_US_12_Shekyan_Toukharian_Hacking_Websocket_Slides.pdf)
