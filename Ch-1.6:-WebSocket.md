@@ -9,3 +9,4 @@
      3. Long polling is done to make **a request in anticipation** of a possible future server event. Instead of immediately returning a response, the server blocks the incoming request until the data comes up or the connection times out.
 * donut or donut hole caching;
 * **If the browser does not handle HTML5**, the browser **will have to do the work to replace the WebSocket functionality**. In that case, you could include regularly timed AJAX calls, such as every 60 seconds, to substitute for the WebSocket functionality.
+* Connection loss: **onclose** or **onerror** client event;
