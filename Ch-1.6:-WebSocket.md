@@ -15,5 +15,7 @@
 
 | Has | Http GET | Http POST | WebSocket |
 | -------------| ------------- |:-------------:| -----:|
-| HEADER | Yes | Yes | No |
+| HEADER | Yes | Yes | No (*) |
 | BODY | No (URL) | Yes | Yes |
+
+* Not only browser should support WebSockets, but also network (looking at the HTTP headers) may treat traffic as malicious.
