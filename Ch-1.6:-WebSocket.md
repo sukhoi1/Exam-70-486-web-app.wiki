@@ -1,6 +1,6 @@
 ### Ch 1.6: WebSocket
 
-* WebSockets;
+* **WebSockets** are not supported in "old" (before HTML5 browsers);
 * **HTTP polling** = use a JavaScript timer to send AJAX requests at regularly scheduled times;
 * TCP-based protocol;
 * **HTTP long polling** = is a server-side technique in which: 
