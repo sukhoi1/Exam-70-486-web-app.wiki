@@ -24,7 +24,7 @@ Three types of solutions available in Azure:
 
 **AppCmd.exe** command-line tool is used in Windows Azure to manage IIS settings at startup.
 
-Roles:
+Roles in Windows Azure: Web, Worker, and VM.
 
 
 * Task as background:
