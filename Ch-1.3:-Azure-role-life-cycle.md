@@ -33,7 +33,7 @@ Roles in Windows Azure: Web, Worker (process), and VM (virtual machine).
 
 |  \ Role | Web | Worker | VM |
 | :---         |     :---:      | :---: | :---: |
-| git status   | git status     | git status    |
+| OnStart   | + | git status    |
 | git diff     | git diff       | git diff      |
 
 * **Web role** can include initialization code in _the ASP.NET Application_Start method_ instead of the **OnStart method**;
