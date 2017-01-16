@@ -22,5 +22,10 @@ Three types of solutions available in Azure:
 * Cloud Services - **initial deployment model** (?) for Azure;
 
 
-**AppCmd.exe** command-line tool is used in Windows Azure to manage IIS settings at
-startup.
+**AppCmd.exe** command-line tool is used in Windows Azure to manage IIS settings at startup.
+
+Roles:
+
+
+* **Web role** can include initialization code in _the ASP.NET Application_Start method_ instead of the **OnStart method**;
+* **OnStart method** and **a startup task** are different notions;
