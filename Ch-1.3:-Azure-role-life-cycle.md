@@ -33,6 +33,6 @@ Roles in Windows Azure: Web, Worker, and VM.
 
 * **Web role** can include initialization code in _the ASP.NET Application_Start method_ instead of the **OnStart method**;
 * **Run** method is equivalent to the **Main** method;
-* **OnStart method** and **a startup task** are different notions: **a startup task** runs in a different process, it can be configured as either **a background** or **foreground task**;
+* **OnStart method** and **a startup task** are different notions: **a startup task** runs in a different process, it can be configured as either **a background** or **foreground task** (these startup tasks can be batch files, console files, or batch files that run Windows PowerShell scripts);
 * **The life-cycle of role**: 
      * Provision Hardware > Run Startup Tasks > OnStart() > Run() > OnEnd();
