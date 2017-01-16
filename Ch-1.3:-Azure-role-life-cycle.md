@@ -28,4 +28,5 @@ Roles:
 
 
 * **Web role** can include initialization code in _the ASP.NET Application_Start method_ instead of the **OnStart method**;
-* **OnStart method** and **a startup task** are different notions;
+* **OnStart method** and **a startup task** are different notions: 
+     * Provision Hardware > Run Startup Tasks > OnStart() > Run() > OnEnd();
