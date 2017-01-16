@@ -1,4 +1,4 @@
-### Ch 1.3: Azure role life-cycle
+### Ch 1.3: Azure role life-cycle (recheck everything)
 
 * Azure is **a stateless system** (virtual machines are stateless), so any changes to the system **whenever a role is run** is not persisted to the next run.
 
