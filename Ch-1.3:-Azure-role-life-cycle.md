@@ -24,15 +24,20 @@ Three types of solutions available in Azure:
 
 **AppCmd.exe** command-line tool is used in Windows Azure to manage IIS settings at startup.
 
-Roles in Windows Azure: Web, Worker, and VM.
+Roles in Windows Azure: Web, Worker (process), and VM (virtual machine).
 
 
 * Task as background:
 
 > < Startup >< Task ... taskType="background" /></ Startup >
 
+|  \ Role | Web | Worker | VM |
+| :---         |     :---:      | :---: | :---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
+
 * **Web role** can include initialization code in _the ASP.NET Application_Start method_ instead of the **OnStart method**;
 * **Run** method is equivalent to the **Main** method;
-* **OnStart method** and **a startup task** are different notions: **a startup task** runs in a different process, it can be configured as either **a background** or **foreground task** (these startup tasks can be batch files, console files, or batch files that run Windows PowerShell scripts);
+* **OnStart method** and **a startup task** are different notions: **a startup task** runs in a different process, it can be configured as either **a background** or **foreground task** (startup tasks run before a role starts, these startup tasks can be batch files, console files, or batch files that run Windows PowerShell scripts);
 * **The life-cycle of role**: 
      * Provision Hardware > Run Startup Tasks > OnStart() > Run() > OnEnd();
