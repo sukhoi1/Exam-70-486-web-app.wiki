@@ -26,14 +26,14 @@
 
 ***
 
-### SignalR in one table
+### SignalR in one table (5 steps)
 
 [Introduction to SignalR](https://www.asp.net/signalr/overview/getting-started/tutorial-getting-started-with-signalr)
 
 | Entity | Server | Client |
 | :------------- |:------------- | :----- |
-| OWIN Startup | IAppBuilder app, app.MapSignalR(); | - |
-| Declaration | class **ChatHub** : Hub { /*method*/ } | var chat = $.connection.**chatHub** |
-| Connection | - | $.connection.**hub**.start().done(function() { ... }); [can not be substituted by variable **chat**] |
-| Msg To Client | Clients.All.**broadcastMessage**(name, message); | chat.client.**broadcastMessage** = function (name, message) { ... } |
-| Msg To Server | void **Send**(string name, string message) { ... } | chat.server.**send**(a, b); |
+| 1. OWIN Startup | IAppBuilder app, app.MapSignalR(); | - |
+| 2. Declaration | class **ChatHub** : Hub { /*method*/ } | var chat = $.connection.**chatHub** |
+| 3. Connection | - | $.connection.**hub**.start().done(function() { ... }); [can not be substituted by variable **chat**] |
+| 4. Msg To Client | Clients.All.**broadcastMessage**(name, message); | chat.client.**broadcastMessage** = function (name, message) { ... } |
+| 5. Msg To Server | void **Send**(string name, string message) { ... } | chat.server.**send**(a, b); |
