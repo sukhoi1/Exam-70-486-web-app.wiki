@@ -21,6 +21,7 @@
 * Not only browser should support WebSockets, but also network (looking at the HTTP headers) may treat traffic as malicious.
 * [SO example of similar issue](http://stackoverflow.com/questions/11582293/signalr-chat-just-working-on-local-network);
 * [Another example](http://stackoverflow.com/questions/23368885/signalr-owin-self-host-on-linux-mono-socketexception-when-clients-lose-connectio)
+
 ***
 
 ### Long-polling (comet programming) [link](https://github.com/sukhoi1/Useful-Notes/wiki/Long-Polling-(comet-programming))
