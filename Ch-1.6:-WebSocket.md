@@ -26,6 +26,13 @@
 
 * An HTTP operation is based on a request-response schema, which is always started by the client.
 
+<img src="http://devgirl.org/wp-content/uploads/2009/07/picture-701.png" />
+
+Implementing two-way communication:
+* polling: request/response;
+* long-polling: request/suspend/response;
+* duplex.
+
 ***
 
 [Introduction to SignalR](https://www.asp.net/signalr/overview/getting-started/tutorial-getting-started-with-signalr)
