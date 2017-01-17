@@ -30,11 +30,12 @@
 
 [Introduction to SignalR](https://www.asp.net/signalr/overview/getting-started/tutorial-getting-started-with-signalr)
 
-* Startup
-     * IAppBuilder app, app.MapSignalR();
+* 
+     * 
 
 | Entity | Server | Client |
 | :------------- |:------------- | :----- |
+| OWIN Startup | IAppBuilder app, app.MapSignalR(); | |
 | Declaration | class ChatHub : Hub { /*method*/ } | var chat = $.connection.chatHub |
 | Connection | - | $.connection.hub.start().done(function() { ... }); |
 | Msg To Client | Clients.All.broadcastMessage(name, message); | chat.client.broadcastMessage = function (name, message) { ... } |
