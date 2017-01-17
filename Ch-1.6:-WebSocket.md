@@ -27,6 +27,7 @@
 * Startup
      * IAppBuilder app, app.MapSignalR();
 * Server
+     * class ChatHub : Hub;
 * Client
      * var chat = $.connection.chatHub;
      * chat.client.broadcastMessage = function() { ... };
