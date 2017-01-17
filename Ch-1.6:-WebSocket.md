@@ -32,6 +32,13 @@
 
 * Startup
      * IAppBuilder app, app.MapSignalR();
+
+| Entity | Server | Client |
+| :------------- |:------------- | :----- |
+| class | class ChatHub : Hub | $.connection.chatHub |
+| connection | - | $.connection.hub.start().done(function() { ... }); |
+| messaging | Clients.All.broadcastMessage(name, message); | void Send(string name, string message); |
+
 * Server
      * class ChatHub : Hub;
 * Client
