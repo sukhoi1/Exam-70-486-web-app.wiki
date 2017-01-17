@@ -23,3 +23,10 @@
 ***
 
 [Introduction to SignalR](https://www.asp.net/signalr/overview/getting-started/tutorial-getting-started-with-signalr)
+
+* Server
+* Client
+     * var chat = $.connection.chatHub;
+     * chat.client.broadcastMessage = function() { ... };
+     * $.connection.hub.start().done(function () { ... };
+          * chat.server.send($('#displayname').val(), $('#message').val());
