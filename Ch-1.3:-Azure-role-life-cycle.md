@@ -36,6 +36,12 @@ Azure Vocabulary
 
 * **Startup tasks** are used to perform actions **before a role starts**;
 
+| Role           | When to use |
+| :---           |      :---         |
+| Web    | When you plan to run IIS in Azure |
+| Worker | Suitable for middle-tier applications **without IIS** |
+| VM     | Complete access to VM |
+
 **AppCmd.exe** command-line tool is used in Windows Azure to manage IIS settings at startup.
 
 Roles in Windows Azure: Web, Worker (process), and VM (virtual machine).
