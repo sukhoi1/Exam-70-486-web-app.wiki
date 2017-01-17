@@ -17,8 +17,6 @@
 | Networking     | +                 | -             | -             | -             |
 Note: this information is different in different sources. The [source](https://channel9.msdn.com/posts/Windows-Azure-Jump-Start-03-Windows-Azure-Lifecycle-Part-1) of this table.
 
-<img src="http://www.opensourceazure.com/blog/wp-content/uploads/2014/01/image6.png" />
-
 **Three types of solutions** available in Azure:
 * **Virtual Machines** give you the most control over the environment, so they are generally a good choice for development and testing, and for running off-the-shelf (close to being shipped) applications in the cloud;
 * **Web Sites** - is a good choice for simple web hosting **without the overhead of maintaining a full virtual machine**;
@@ -59,15 +57,13 @@ Azure Vocabulary
 ### Start, Run, Stop events
 
 
-|  \ Role | Web | Worker | VM |
-| :---         |     :---:      | :---: | :---: |
-| OnStart   | + | ? | ? | 
-| git diff     | git diff       | git diff      |
+| Event | Description |
+| :--- |     :---      |
+| OnStart | **Web role** can include initialization code in _the ASP.NET Application_Start method_ instead of the **OnStart method** |
+| Run | Run method is equivalent to the **Main** method |
+| OnEnd | -  |
 
-* **Web role** can include initialization code in _the ASP.NET Application_Start method_ instead of the **OnStart method**;
-* **Run** method is equivalent to the **Main** method;
-* **OnStart method** and **a startup task** are different notions: **a startup task** runs in a different process, it can be configured as either **a background** or **foreground task** (startup tasks run before a role starts, these startup tasks can be batch files, console files, or batch files that run Windows PowerShell scripts);
 * **The life-cycle of role**: 
      * Provision Hardware > 
-     * Run Startup Tasks > 
-     * Role starts: { OnStart() > Run() > OnEnd() };
+     * Run Startup Tasks (actions before a role starts) > 
+     * { OnStart() > Run() > OnEnd() };
