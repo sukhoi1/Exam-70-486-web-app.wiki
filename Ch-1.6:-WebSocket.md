@@ -19,3 +19,7 @@
 | BODY | No (URL) | Yes | Yes |
 
 * Not only browser should support WebSockets, but also network (looking at the HTTP headers) may treat traffic as malicious.
+
+***
+
+[Introduction to SignalR](https://www.asp.net/signalr/overview/getting-started/tutorial-getting-started-with-signalr)
