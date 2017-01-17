@@ -25,7 +25,8 @@ Note: this information is different in different sources. The [source](https://c
 ***
 Azure Vocabulary
 
-* IT High Availability **Disaster recovery (DR)** is a holistic strategy including people, processes, policies, and technologies. It focuses on restoring the IT systems critical to supporting business functions. [Source](https://www.rackspace.com/disaster-recovery-planning)
+* IT High Availability **Disaster recovery (DR)** is a holistic strategy including people, processes, policies, and technologies. It focuses on restoring the IT systems critical to supporting business functions. [Source](https://www.rackspace.com/disaster-recovery-planning);
+* Scalability;
 
 ***
 
