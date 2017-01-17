@@ -36,7 +36,7 @@ Azure Vocabulary
 
 * **Purpose**. **Startup tasks** are used to perform actions **before a role starts** such as:
      * install a component;
-     * set registry keys;
+     * set registry keys (VM are stateless => registry information will not be persisted the next time the role restarts);
      * commonly used for starting long-running processes;
 * A typical startup task is **a console application** or **a batch file**:
      * that start one or more Windows PowerShell scripts;
