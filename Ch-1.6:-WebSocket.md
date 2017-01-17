@@ -22,6 +22,8 @@
 
 ***
 
+### Long-polling (comet programming)
+
 <img src="http://1.bp.blogspot.com/-i79ElUMQ5Kk/UgrSYN8bXEI/AAAAAAAAA_A/u7o6ss2qkNk/s1600/simplexhalfduplexfullduplex.JPG"/>
 
 * An HTTP operation is based on a request-response schema, which is always started by the client.
