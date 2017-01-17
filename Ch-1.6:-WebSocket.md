@@ -22,6 +22,10 @@
 
 ***
 
+<img src="http://1.bp.blogspot.com/-i79ElUMQ5Kk/UgrSYN8bXEI/AAAAAAAAA_A/u7o6ss2qkNk/s1600/simplexhalfduplexfullduplex.JPG"/>
+
+***
+
 [Introduction to SignalR](https://www.asp.net/signalr/overview/getting-started/tutorial-getting-started-with-signalr)
 
 * Startup
