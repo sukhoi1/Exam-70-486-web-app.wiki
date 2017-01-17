@@ -30,7 +30,7 @@
 
 Implementing two-way communication:
 * polling: request/response;
-* long-polling: request/suspend/response;
+* long-polling ([comet programming](https://en.wikipedia.org/wiki/Comet_%28programming%29)): request/suspend/response;
 * duplex.
 
 ***
