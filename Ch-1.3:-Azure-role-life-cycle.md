@@ -34,11 +34,14 @@ Azure Vocabulary
 
 ### Startup Tasks
 
-* **Startup tasks** are used to perform actions **before a role starts**;
+* **Startup tasks** are used to perform actions **before a role starts** such as:
+     * install a component;
+     * set registry keys;
+     * commonly used for starting long-running processes.
 
 | Role           | Usage | Startup tasks |
 | :---           |      :---         | :---: |
-| Web    | When you plan to run IIS in Azure. | + |
+| Web    | When you plan to **run IIS in Azure**. | + |
 | Worker | Suitable for middle-tier applications **without IIS**. | + |
 | VM     | Complete access to VM. | - |
 
