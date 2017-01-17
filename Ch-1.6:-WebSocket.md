@@ -38,4 +38,4 @@
 | class | class ChatHub : Hub | var chat = $.connection.chatHub |
 | connection | - | $.connection.hub.start().done(function() { ... }); |
 | Msg To Client | Clients.All.broadcastMessage(name, message); | chat.client.broadcastMessage = function (name, message) { ... } |
-| Msg To Server | void Send(string name, string message); | chat.server.send(a, b); |
+| Msg To Server | void Send(string name, string message) { ... } | chat.server.send(a, b); |
