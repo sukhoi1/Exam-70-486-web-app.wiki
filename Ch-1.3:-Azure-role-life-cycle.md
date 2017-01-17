@@ -17,7 +17,7 @@
 | Networking     | +                 | -             | -             | -             |
 Note: this information is different in different sources. The [source](https://channel9.msdn.com/posts/Windows-Azure-Jump-Start-03-Windows-Azure-Lifecycle-Part-1) of this table.
 
-Three types of solutions available in Azure:
+**Three types of solutions** available in Azure:
 * **Virtual Machines** give you the most control over the environment, so they are generally a good choice for development and testing, and for running off-the-shelf applications in the cloud;
 * **Web Sites** - is a good choice for simple web hosting **without the overhead of maintaining a full virtual machine**;
 * Cloud Services - **initial deployment model** (?) for Azure;
