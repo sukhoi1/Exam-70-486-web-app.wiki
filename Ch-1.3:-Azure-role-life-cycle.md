@@ -4,7 +4,7 @@
 
 [Session state in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-dotnet-session-state-caching): If your ASP.NET web app uses session state, you will need to configure an external session state provider (either **the Redis Cache Service** or **a SQL Server session** state provider). **If you use session state**, and don't use an external provider, **you will be limited to one instance of your web app**. The Redis Cache Service is the fastest and simplest to enable.
 
-|                | Packaged software | IaaS          | PaaS          | SaaS          |
+|                | Packaged software | IaaS (Infrastructure) | PaaS (Platform) | SaaS (Software) |
 | :---           |     :---:         |     :---:     |     :---:     |          ---: |
 | Applications   | +                 | +             | +             | -             |
 | Data           | +                 | +             | +             | -             |
@@ -16,19 +16,6 @@
 | Storage        | +                 | -             | -             | -             |
 | Networking     | +                 | -             | -             | -             |
 [Table source](https://channel9.msdn.com/posts/Windows-Azure-Jump-Start-03-Windows-Azure-Lifecycle-Part-1) 
-
-
-*  manage: 
-     * Networking, Storage, Servers, Virtualization | 
-     * O/S, Middleware, Runtime | 
-     * Data, Applications
-* IaaS (infrastructure as a service):
-     * O/S, Middleware, Runtime | 
-     * Data, Applications
-* PaaS (platform as a service)
-     * Data, Applications
-* SaaS (software as a service)
-     * ∅
 
 Three types of solutions available in Azure:
 * **Virtual Machines** give you the most control over the environment, so they are generally a good choice for development and testing, and for running off-the-shelf applications in the cloud;
