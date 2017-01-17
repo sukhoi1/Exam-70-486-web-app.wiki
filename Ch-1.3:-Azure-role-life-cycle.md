@@ -59,11 +59,11 @@ Azure Vocabulary
 
 | Event | Description |
 | :--- |     :---      |
-| OnStart | **Web role** can include initialization code in _the ASP.NET Application_Start method_ instead of the **OnStart method** |
-| Run | Run method is equivalent to the **Main** method |
+| OnStart | **Web role** can include initialization code in _the ASP.NET Application_Start method_ instead of the **OnStart method**. |
+| Run | Run method is equivalent to the **Main** method. |
 | OnEnd | -  |
 
 * **The life-cycle of role**: 
      * Provision Hardware > 
      * Run Startup Tasks (actions before a role starts) > 
-     * { OnStart() > Run() > OnEnd() };
+     * { OnStart() > Run() > OnEnd() }.
