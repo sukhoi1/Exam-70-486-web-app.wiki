@@ -15,6 +15,7 @@
 | Servers        | +                 | -             | -             | -             |
 | Storage        | +                 | -             | -             | -             |
 | Networking     | +                 | -             | -             | -             |
+[Table source](http://channel9.msdn.com/posts/Windows-Azure- Jump-Start-03-Windows-Azure-Lifecycle-Part-1) 
 
 
 *  manage: 
