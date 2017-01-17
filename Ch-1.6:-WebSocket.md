@@ -30,9 +30,6 @@
 
 [Introduction to SignalR](https://www.asp.net/signalr/overview/getting-started/tutorial-getting-started-with-signalr)
 
-* 
-     * 
-
 | Entity | Server | Client |
 | :------------- |:------------- | :----- |
 | OWIN Startup | IAppBuilder app, app.MapSignalR(); | |
