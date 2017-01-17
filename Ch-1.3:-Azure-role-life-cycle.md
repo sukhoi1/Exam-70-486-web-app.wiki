@@ -52,7 +52,7 @@ Azure Vocabulary
 | Worker | Suitable for middle-tier applications **without IIS**. | + |
 | VM     | Complete access to VM. | - |
 
-
+### Start, Run, Stop events
 
 
 |  \ Role | Web | Worker | VM |
