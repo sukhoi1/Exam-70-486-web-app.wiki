@@ -18,10 +18,16 @@
 Note: this information is different in different sources. The [source](https://channel9.msdn.com/posts/Windows-Azure-Jump-Start-03-Windows-Azure-Lifecycle-Part-1) of this table.
 
 **Three types of solutions** available in Azure:
-* **Virtual Machines** give you the most control over the environment, so they are generally a good choice for development and testing, and for running off-the-shelf applications in the cloud;
+* **Virtual Machines** give you the most control over the environment, so they are generally a good choice for development and testing, and for running off-the-shelf (close to being shipped) applications in the cloud;
 * **Web Sites** - is a good choice for simple web hosting **without the overhead of maintaining a full virtual machine**;
 * Cloud Services - **initial deployment model** (?) for Azure;
 
+***
+Azure Vocabulary
+
+* **Disaster recovery (DR)** is a holistic strategy including people, processes, policies, and technologies. It focuses on restoring the IT systems critical to supporting business functions. [Source](https://www.rackspace.com/disaster-recovery-planning)
+
+***
 
 **AppCmd.exe** command-line tool is used in Windows Azure to manage IIS settings at startup.
 
