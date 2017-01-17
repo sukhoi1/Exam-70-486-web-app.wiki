@@ -35,5 +35,5 @@
 | 1. OWIN Startup | IAppBuilder app, app.MapSignalR(); | - |
 | 2. Declaration | class **ChatHub** : Hub { /*method*/ } | var chat = $.connection.**chatHub** |
 | 3. Connection | - | $.connection.**hub**.start().done(function() { ... }); [can not be substituted by variable **chat**] |
-| 4. Msg To Client | Clients.All.**broadcastMessage**(name, message); | chat.client.**broadcastMessage** = function (name, message) { ... } |
+| 4. Msg To Client | Clients.All.**broadcastMessage**(name, message); [can not be called from ChatHub constructor] | chat.client.**broadcastMessage** = function (name, message) { ... } |
 | 5. Msg To Server | void **Send**(string name, string message) { ... } | chat.server.**send**(a, b); |
