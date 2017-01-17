@@ -35,14 +35,7 @@
 
 | Entity | Server | Client |
 | :------------- |:------------- | :----- |
-| class | class ChatHub : Hub | $.connection.chatHub |
+| class | class ChatHub : Hub | var chat = $.connection.chatHub |
 | connection | - | $.connection.hub.start().done(function() { ... }); |
-| messaging | Clients.All.broadcastMessage(name, message); | void Send(string name, string message); |
-
-* Server
-     * class ChatHub : Hub;
-* Client
-     * var chat = $.connection.chatHub;
-     * chat.client.broadcastMessage = function() { ... };
-     * $.connection.hub.start().done(function () { ... };
-          * chat.server.send($('#displayname').val(), $('#message').val());
+| To Client | Clients.All.broadcastMessage(name, message); | chat.client.broadcastMessage = function (name, message) { ... } |
+| To Server | void Send(string name, string message); | chat.server.send(a, b); |
