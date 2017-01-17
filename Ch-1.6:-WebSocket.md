@@ -31,6 +31,7 @@
 Implementing two-way communication:
 * polling: request/response;
 * long-polling ([comet programming](https://en.wikipedia.org/wiki/Comet_%28programming%29)): request/suspend/response;
+     * [Example 1: HTTP Push from SQL Server — Comet SQL](https://www.codeproject.com/Articles/63568/HTTP-Push-from-SQL-Server-Comet-SQL)
 * duplex.
 
 ***
