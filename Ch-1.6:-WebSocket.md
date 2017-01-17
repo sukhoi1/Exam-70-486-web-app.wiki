@@ -33,7 +33,7 @@
 | Entity | Server | Client |
 | :------------- |:------------- | :----- |
 | OWIN Startup | IAppBuilder app, app.MapSignalR(); | - |
-| Declaration | class ChatHub : Hub { /*method*/ } | var chat = $.connection.chatHub |
+| Declaration | class **ChatHub** : Hub { /*method*/ } | var chat = $.connection.**chatHub** |
 | Connection | - | $.connection.hub.start().done(function() { ... }); |
-| Msg To Client | Clients.All.broadcastMessage(name, message); | chat.client.broadcastMessage = function (name, message) { ... } |
-| Msg To Server | void Send(string name, string message) { ... } | chat.server.send(a, b); |
+| Msg To Client | Clients.All.**broadcastMessage**(name, message); | chat.client.**broadcastMessage** = function (name, message) { ... } |
+| Msg To Server | void **Send**(string name, string message) { ... } | chat.server.**send**(a, b); |
