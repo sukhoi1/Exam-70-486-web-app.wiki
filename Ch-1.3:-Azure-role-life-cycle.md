@@ -43,6 +43,8 @@ Azure Vocabulary
      * can use environment variables to pass information into the task;
      * can store a file on the file-system;
      * runs each time role recycles or server reboots;
+     * marking task **background task**: `< Startup >< Task ... taskType="background" /></ Startup >`;
+     * **AppCmd.exe** command-line tool is used in Windows Azure to manage IIS settings at startup;
 
 | Role           | Usage | Startup tasks |
 | :---           |      :---         | :---: |
@@ -50,14 +52,8 @@ Azure Vocabulary
 | Worker | Suitable for middle-tier applications **without IIS**. | + |
 | VM     | Complete access to VM. | - |
 
-**AppCmd.exe** command-line tool is used in Windows Azure to manage IIS settings at startup.
-
-Roles in Windows Azure: Web, Worker (process), and VM (virtual machine).
 
 
-* Task as background:
-
-> < Startup >< Task ... taskType="background" /></ Startup >
 
 |  \ Role | Web | Worker | VM |
 | :---         |     :---:      | :---: | :---: |
