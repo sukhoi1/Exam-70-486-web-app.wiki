@@ -28,6 +28,8 @@
 
 ***
 
+### SignalR in one table
+
 [Introduction to SignalR](https://www.asp.net/signalr/overview/getting-started/tutorial-getting-started-with-signalr)
 
 | Entity | Server | Client |
