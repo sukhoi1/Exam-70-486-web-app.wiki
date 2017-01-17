@@ -66,4 +66,6 @@ Azure Vocabulary
 * **Run** method is equivalent to the **Main** method;
 * **OnStart method** and **a startup task** are different notions: **a startup task** runs in a different process, it can be configured as either **a background** or **foreground task** (startup tasks run before a role starts, these startup tasks can be batch files, console files, or batch files that run Windows PowerShell scripts);
 * **The life-cycle of role**: 
-     * Provision Hardware > Run Startup Tasks > OnStart() > Run() > OnEnd();
+     * Provision Hardware > 
+     * Run Startup Tasks > 
+     * Role starts: { OnStart() > Run() > OnEnd() };
